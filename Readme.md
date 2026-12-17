@@ -1,22 +1,5 @@
 # RestoFlow -- Smart Restaurant Management System
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}A real-time restaurant management and QR-based food
-ordering platform.`</strong>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<a href="https://smart-restaurant-management-1.onrender.com">`{=html}Live
-Frontend`</a>`{=html} ·
-`<a href="https://smart-restaurant-management-he75.onrender.com">`{=html}Backend`</a>`{=html}
-```{=html}
-</p>
-```
 ## Overview
 
 **RestoFlow** is a full-stack restaurant management system designed to
@@ -250,12 +233,7 @@ Contributions and suggestions are welcome.
 
 -   GitHub: [@asmitmishra234](https://github.com/asmitmishra234)
 
-------------------------------------------------------------------------
+---------------------------------------------------------------------
 
-```{=html}
-<p align="center">
-```
 Made with ❤️ for smarter restaurant operations.
-```{=html}
-</p>
-```
+
